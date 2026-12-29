@@ -10,6 +10,6 @@ The coordinator reuses existing records or creates project-brain/board.md in the
 
 ## Conversation titles
 
-Use the project name followed by 丨 and either 总控室 for the coordinator or a short action for each workstream, such as AI出海丨筛选海外需求. Naming applies to new and resumed project conversations only. Existing compliant titles, user-chosen titles and scheduled tasks stay unchanged. If the host cannot rename a conversation, the skill suggests a title instead.
+Starting Project Brain in a regular chat makes that chat the coordinator. When supported, it formats default titles and overly long managed titles (over 20 characters by default) as AI出海丨总控室 or AI出海丨筛选海外需求. A manual rename stops automatic renaming for that conversation until you explicitly opt back in. If title origin cannot be verified, the current title stays. This is checked on activation or resumption, with no background monitoring.
 
 [Chinese guide](README.md) · [MIT](LICENSE)
