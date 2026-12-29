@@ -8,6 +8,14 @@ For a quick trial, copy the block in [PROMPT.md](PROMPT.md) and replace the last
 
 The coordinator reuses existing records or creates project-brain/board.md in the target project. On resumption it checks evidence before closing tasks. In read-only sessions, save the board from chat yourself. Delegation requires explicit authorization and available tools. Otherwise work proceeds sequentially. No background service is included.
 
+## One installation · 0.6.0
+
+All five rule sets load together when the skill starts. Keep the complete folder. You can skip a feature for one task or disable it for a project. The skill checks companion files on first use. Creating conversations, delegation and deletion still require appropriate tools and authorization.
+
+## Project housekeeping · 0.5.0
+
+Ask for a read-only inventory, separate scratch files from deliverables, or refresh a compact handoff while retaining historical records. Optional Python tooling releases only individually registered disposable files after explicit authorization and verification. No scheduled or bulk deletion.
+
 ## Coordinator handoff · 0.4.3
 
 Explicitly authorize a new conversation on a real context warning for the current project. When supported, the coordinator notifies you, pauses dispatch, saves a short checkpoint and opens a fresh conversation in the same project. The successor verifies the batch and acknowledges ownership before continuing. If tools, identity checks or shared state are missing, transfer the summary manually. This is an instruction-based workflow, not a background monitor. Automatic handoff is pending client testing.
