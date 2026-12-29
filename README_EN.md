@@ -8,6 +8,10 @@ For a quick trial, copy the block in [PROMPT.md](PROMPT.md) and replace the last
 
 The coordinator reuses existing records or creates project-brain/board.md in the target project. On resumption it checks evidence before closing tasks. In read-only sessions, save the board from chat yourself. Delegation requires explicit authorization and available tools. Otherwise work proceeds sequentially. No background service is included.
 
+## Proactive delegation · 0.7.0
+
+On first actionable startup or upgrade, the coordinator reviews pending tasks and existing owners. Where supported it asks once about project-wide, one-request or single-chat operation. It reuses eligible sessions before branching, reports blockers and verifies delivery. Project-wide consent must remain verifiable. Pausing stops new assignments without canceling work in progress.
+
 ## One installation · 0.6.0
 
 All five rule sets load together when the skill starts. Keep the complete folder. You can skip a feature for one task or disable it for a project. The skill checks companion files on first use. Creating conversations, delegation and deletion still require appropriate tools and authorization.
