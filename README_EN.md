@@ -8,6 +8,10 @@ For a quick trial, copy the block in [PROMPT.md](PROMPT.md) and replace the last
 
 The coordinator reuses existing records or creates project-brain/board.md in the target project. On resumption it checks evidence before closing tasks. In read-only sessions, save the board from chat yourself. Delegation requires explicit authorization and available tools. Otherwise work proceeds sequentially. No background service is included.
 
+## 0.8.0 · Context and review
+
+The coordinator checks for redundant reads, unnecessary polling and rework at milestones. The optional read-only brief.py helper returns bounded Markdown excerpts with revision checks. No background job is required.
+
 ## Proactive delegation · 0.7.0
 
 On first actionable startup or upgrade, the coordinator reviews pending tasks and existing owners. Where supported it asks once about project-wide, one-request or single-chat operation. It reuses eligible sessions before branching, reports blockers and verifies delivery. Project-wide consent must remain verifiable. Pausing stops new assignments without canceling work in progress.
